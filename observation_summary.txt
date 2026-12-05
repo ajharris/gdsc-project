@@ -1,0 +1,150 @@
+notebooks/01_main_analysis.ipynb:211:    "In this project, **GDSC release 8.4** provides the GDSC1 and GDSC2 fitted drug-response tables and cell-line metadata. The response tables identify the drug and cell line and contain **AUC** (area under the dose-response curve) and **LN_IC50** (the natural logarithm of the concentration associated with 50% inhibition). The metadata supplies tissue labels and identifiers so we can define the cohort. AUC is the prediction target in this notebook; LN_IC50 is retained for a separate sensitivity analysis.\n",
+notebooks/01_main_analysis.ipynb:321:       "      <td>GDSC1</td>\n",
+notebooks/01_main_analysis.ipynb:345:       "      <td>GDSC1</td>\n",
+notebooks/01_main_analysis.ipynb:369:       "      <td>GDSC1</td>\n",
+notebooks/01_main_analysis.ipynb:393:       "      <td>GDSC1</td>\n",
+notebooks/01_main_analysis.ipynb:417:       "      <td>GDSC1</td>\n",
+notebooks/01_main_analysis.ipynb:528:       "0   GDSC1             361       17635802     684057            ES5   \n",
+notebooks/01_main_analysis.ipynb:529:       "1   GDSC1             361       17636176     684059            ES7   \n",
+notebooks/01_main_analysis.ipynb:530:       "2   GDSC1             361       17636568     684062          EW-11   \n",
+notebooks/01_main_analysis.ipynb:531:       "3   GDSC1             361       17636912     684072        SK-ES-1   \n",
+notebooks/01_main_analysis.ipynb:532:       "4   GDSC1             361       17637300     687448       COLO-829   \n",
+notebooks/01_main_analysis.ipynb:1185:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1200:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1215:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1230:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1245:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1260:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1275:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1290:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1305:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1320:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1335:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1350:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1365:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1380:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1395:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1410:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1425:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1440:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1455:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1470:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1608:       "0   (GDSC1, GDSC2)                               (MEK1, MEK2,)   \n",
+notebooks/01_main_analysis.ipynb:1609:       "1   (GDSC1, GDSC2)  (FGFR1, FGFR2, FGFR3, FGRF1, FGFR2, FGFR3)   \n",
+notebooks/01_main_analysis.ipynb:1610:       "2   (GDSC1, GDSC2)                                     (BRAF,)   \n",
+notebooks/01_main_analysis.ipynb:1611:       "3   (GDSC1, GDSC2)                             (CHEK1, CHEK2,)   \n",
+notebooks/01_main_analysis.ipynb:1612:       "4   (GDSC1, GDSC2)                             (PARP1, PARP2,)   \n",
+notebooks/01_main_analysis.ipynb:1613:       "5   (GDSC1, GDSC2)                           (PI3K (class 1),)   \n",
+notebooks/01_main_analysis.ipynb:1614:       "6   (GDSC1, GDSC2)                              (EGFR, ERBB2,)   \n",
+notebooks/01_main_analysis.ipynb:1615:       "7   (GDSC1, GDSC2)                                     (TOP1,)   \n",
+notebooks/01_main_analysis.ipynb:1616:       "8   (GDSC1, GDSC2)           (Amyloid beta20, Amyloid beta40,)   \n",
+notebooks/01_main_analysis.ipynb:1617:       "9   (GDSC1, GDSC2)                (Pyrimidine antimetabolite,)   \n",
+notebooks/01_main_analysis.ipynb:1618:       "10  (GDSC1, GDSC2)                               (MEK1, MEK2,)   \n",
+notebooks/01_main_analysis.ipynb:1619:       "11  (GDSC1, GDSC2)                   (BRD2, BRD3, BRD4, BRDT,)   \n",
+notebooks/01_main_analysis.ipynb:1620:       "12  (GDSC1, GDSC2)                          (DNA crosslinker,)   \n",
+notebooks/01_main_analysis.ipynb:1621:       "13  (GDSC1, GDSC2)                                 (ESR, ESR1)   \n",
+notebooks/01_main_analysis.ipynb:1622:       "14  (GDSC1, GDSC2)                   (Microtubule stabiliser,)   \n",
+notebooks/01_main_analysis.ipynb:1623:       "15  (GDSC1, GDSC2)  (G9A, GLP, G9a and GLP methyltransferases)   \n",
+notebooks/01_main_analysis.ipynb:1624:       "16  (GDSC1, GDSC2)                                (IGF1R, IR,)   \n",
+notebooks/01_main_analysis.ipynb:1625:       "17  (GDSC1, GDSC2)                             (GSK3A, GSK3B,)   \n",
+notebooks/01_main_analysis.ipynb:1626:       "18  (GDSC1, GDSC2)                   (TGFBR1, ACVR1B, ACVR1C,)   \n",
+notebooks/01_main_analysis.ipynb:1627:       "19  (GDSC1, GDSC2)                                       (AR,)   \n",
+notebooks/01_main_analysis.ipynb:1667:       " 'n_duplicated_drug_cell_line_pairs': 6713,\n",
+notebooks/01_main_analysis.ipynb:1693:    "{key: value for key, value in duplicate_diagnostics.items() if key != \"duplicated_pairs\"}\n"
+notebooks/01_main_analysis.ipynb:1703:    "The experiment selects the eligible drug with greatest cell-line coverage, breaking exact ties by lowest `DRUG_ID`. AUC is the primary target. GDSC1/GDSC2 are separate screens and are not averaged; the screen with greatest usable AUC coverage is selected.\n"
+notebooks/01_main_analysis.ipynb:1759:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1774:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1789:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1804:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1819:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1834:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1849:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1864:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1879:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1894:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1909:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1924:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1939:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1954:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1969:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1984:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:1999:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:2014:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:2029:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:2044:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:2182:       "0   (GDSC1, GDSC2)                               (MEK1, MEK2,)   \n",
+notebooks/01_main_analysis.ipynb:2183:       "1   (GDSC1, GDSC2)  (FGFR1, FGFR2, FGFR3, FGRF1, FGFR2, FGFR3)   \n",
+notebooks/01_main_analysis.ipynb:2184:       "2   (GDSC1, GDSC2)                                     (BRAF,)   \n",
+notebooks/01_main_analysis.ipynb:2185:       "3   (GDSC1, GDSC2)                             (CHEK1, CHEK2,)   \n",
+notebooks/01_main_analysis.ipynb:2186:       "4   (GDSC1, GDSC2)                             (PARP1, PARP2,)   \n",
+notebooks/01_main_analysis.ipynb:2187:       "5   (GDSC1, GDSC2)                           (PI3K (class 1),)   \n",
+notebooks/01_main_analysis.ipynb:2188:       "6   (GDSC1, GDSC2)                              (EGFR, ERBB2,)   \n",
+notebooks/01_main_analysis.ipynb:2189:       "7   (GDSC1, GDSC2)                                     (TOP1,)   \n",
+notebooks/01_main_analysis.ipynb:2190:       "8   (GDSC1, GDSC2)           (Amyloid beta20, Amyloid beta40,)   \n",
+notebooks/01_main_analysis.ipynb:2191:       "9   (GDSC1, GDSC2)                (Pyrimidine antimetabolite,)   \n",
+notebooks/01_main_analysis.ipynb:2192:       "10  (GDSC1, GDSC2)                               (MEK1, MEK2,)   \n",
+notebooks/01_main_analysis.ipynb:2193:       "11  (GDSC1, GDSC2)                   (BRD2, BRD3, BRD4, BRDT,)   \n",
+notebooks/01_main_analysis.ipynb:2194:       "12  (GDSC1, GDSC2)                          (DNA crosslinker,)   \n",
+notebooks/01_main_analysis.ipynb:2195:       "13  (GDSC1, GDSC2)                                 (ESR, ESR1)   \n",
+notebooks/01_main_analysis.ipynb:2196:       "14  (GDSC1, GDSC2)                   (Microtubule stabiliser,)   \n",
+notebooks/01_main_analysis.ipynb:2197:       "15  (GDSC1, GDSC2)  (G9A, GLP, G9a and GLP methyltransferases)   \n",
+notebooks/01_main_analysis.ipynb:2198:       "16  (GDSC1, GDSC2)                                (IGF1R, IR,)   \n",
+notebooks/01_main_analysis.ipynb:2199:       "17  (GDSC1, GDSC2)                             (GSK3A, GSK3B,)   \n",
+notebooks/01_main_analysis.ipynb:2200:       "18  (GDSC1, GDSC2)                   (TGFBR1, ACVR1B, ACVR1C,)   \n",
+notebooks/01_main_analysis.ipynb:2201:       "19  (GDSC1, GDSC2)                                       (AR,)   \n",
+notebooks/01_main_analysis.ipynb:2267:       "      <td>(GDSC1, GDSC2)</td>\n",
+notebooks/01_main_analysis.ipynb:2358:       "97       1  Erlotinib          108            129  (GDSC1, GDSC2)   \n",
+notebooks/01_main_analysis.ipynb:2400:       "      <td>GDSC1</td>\n",
+notebooks/01_main_analysis.ipynb:2408:       "      <td>GDSC2</td>\n",
+notebooks/01_main_analysis.ipynb:2502:       "0   GDSC1               21            21                            21   \n",
+notebooks/01_main_analysis.ipynb:2503:       "1   GDSC2              108           108                           108   \n",
+notebooks/01_main_analysis.ipynb:2517:      "{'selected_dataset': 'GDSC2', 'screen_specific_drug_id': 1168, 'response_rows': 108, 'unique_cell_lines': 108, 'missing_auc_rows_excluded': 0}\n"
+notebooks/01_main_analysis.ipynb:3440:    "feature_ranking.head(20).merge(feature_stability, on=\"GENE_SYMBOL\")\n"
+notebooks/01_main_analysis.ipynb:3701:    "The project established a memory-safe GDSC/COSMIC workflow, selected Erlotinib from GDSC2 in `lung_NSCLC`, and locked a Ridge model after validation-only development. Its held-out result and feature ranking are fixed records for the AUC experiment.\n"
+notebooks/experiments/erlotinib_lung_nsclc_auc.ipynb:168:      "source": "## Resolve the response cohort\nUse the requested drug, selecting the screen with the most usable cell lines\n(GDSC1 breaks a tie). Screens are not averaged. Within-screen duplicates are errors.\n"
+notebooks/02_biological_context.ipynb:217:    "| Dataset/screen | GDSC2 |\n",
+src/gdsc/preprocessing.py:76:        metadata.groupby(column, dropna=False)
+src/gdsc/preprocessing.py:89:    summary = (data.groupby(tissue_column, dropna=False)
+src/gdsc/preprocessing.py:114:    summary = data.groupby(grouping, dropna=False).agg(N_OBSERVATIONS=(drug_column, "size"), N_CELL_LINES=("COSMIC_ID", "nunique")).reset_index()
+src/gdsc/preprocessing.py:119:            counts = data.groupby(grouping, dropna=False)[metric].count().rename(availability).reset_index()
+src/gdsc/preprocessing.py:120:            summary = summary.merge(counts, on=grouping, how="left")
+src/gdsc/preprocessing.py:126:        datasets = data.groupby(grouping, dropna=False)["DATASET"].agg(lambda values: tuple(sorted(values.dropna().unique())))
+src/gdsc/preprocessing.py:127:        summary = summary.merge(datasets.rename("DATASETS").reset_index(), on=grouping, how="left")
+src/gdsc/preprocessing.py:130:            context = data.groupby(grouping, dropna=False)[column].agg(lambda values: tuple(sorted(values.dropna().unique())))
+src/gdsc/preprocessing.py:131:            summary = summary.merge(context.rename(column).reset_index(), on=grouping, how="left")
+src/gdsc/preprocessing.py:133:        identifiers = data.groupby(grouping, dropna=False)["DRUG_ID"].agg(lambda values: tuple(sorted(values.dropna().unique())))
+src/gdsc/preprocessing.py:134:        summary = summary.merge(identifiers.rename("DRUG_ID").reset_index(), on=grouping, how="left")
+src/gdsc/preprocessing.py:144:    names = data.groupby("DRUG_NAME", dropna=False)["DRUG_ID"].nunique()
+src/gdsc/preprocessing.py:145:    identifiers = data.groupby("DRUG_ID", dropna=False)["DRUG_NAME"].nunique()
+src/gdsc/preprocessing.py:152:    counts = data.groupby([drug, "COSMIC_ID"], dropna=False).size()
+src/gdsc/preprocessing.py:156:        datasets = data.groupby([drug, "COSMIC_ID"], dropna=False)["DATASET"].agg(lambda values: tuple(sorted(values.dropna().unique()))).rename("DATASETS").reset_index()
+src/gdsc/preprocessing.py:157:        pairs = pairs.merge(datasets, on=[drug, "COSMIC_ID"], how="left")
+src/gdsc/preprocessing.py:158:    return {"n_drug_cell_line_records": len(data), "n_unique_drug_cell_line_pairs": len(counts), "n_duplicated_drug_cell_line_pairs": len(duplicate), "max_records_per_pair": int(counts.max()) if len(counts) else 0, "duplicated_pairs": pairs}
+src/gdsc/preprocessing.py:236:    GDSC1 wins an exact coverage tie.  Within the chosen screen a repeated
+src/gdsc/preprocessing.py:250:        selected.groupby("DATASET", dropna=False)
+src/gdsc/preprocessing.py:259:    # AUC/LN_IC50 availability defines response coverage. GDSC1 is the stated
+src/gdsc/preprocessing.py:261:    summary["_DATASET_TIE_BREAK"] = summary["DATASET"].ne("GDSC1").astype(int)
+src/gdsc/preprocessing.py:270:    duplicate = source.groupby(["DRUG_ID", "COSMIC_ID"], dropna=False).size()
+src/gdsc/preprocessing.py:378:    summary = cohort.groupby("DRUG_NAME", dropna=False).agg(n_observations=("DRUG_NAME", "size"), n_cell_lines=("COSMIC_ID", "nunique")).reset_index()
+src/gdsc/preprocessing.py:420:    if response_cohort.duplicated("COSMIC_ID").any():
+src/gdsc/preprocessing.py:427:    mapped = response_cohort.merge(mapping, on="COSMIC_ID", how="left", validate="one_to_one")
+src/gdsc/preprocessing.py:434:    wide = expression.pivot(
+src/gdsc/preprocessing.py:520:    if selected.duplicated("COSMIC_ID").any():
+src/gdsc/preprocessing.py:523:    selected = selected.merge(mapping, on="COSMIC_ID", how="left", validate="one_to_one")
+src/gdsc/preprocessing.py:526:    wide = expression.pivot(index="COSMIC_SAMPLE_ID", columns="GENE_SYMBOL", values="Z_SCORE").reindex(mapped["COSMIC_SAMPLE_ID"])
+src/gdsc/preprocessing.py:644:    if genomic_data[genomic_cell_line_id].duplicated().any():
+src/gdsc/preprocessing.py:680:    joined = response.merge(genomic, on=response_cell_line_id, how="inner", validate="many_to_one")
+src/gdsc/cosmic.py:3:Raw COSMIC files remain in ``data/raw``. A de-duplicated long-format Parquet
+src/gdsc/cosmic.py:194:            grouped = values.groupby(["COSMIC_SAMPLE_ID", "SAMPLE_NAME", "GENE_SYMBOL"], as_index=False)["Z_SCORE"].agg(["sum", "count"]).reset_index()
+src/gdsc/cosmic.py:208:                progress("Writing the de-duplicated long-format Parquet cache.")
+src/gdsc/cosmic.py:235:    merge and callers do not need to relocate a large generated artifact.
+src/gdsc/cosmic.py:295:            batch.to_pandas().drop_duplicates()
+src/gdsc/cosmic.py:298:        samples = pd.concat(sample_batches, ignore_index=True).drop_duplicates()
+src/gdsc/cosmic.py:300:    ambiguous = samples.groupby("SAMPLE_NAME")["COSMIC_SAMPLE_ID"].nunique()
+src/gdsc/cosmic.py:304:    gdsc = gdsc_metadata[["COSMIC_ID", "Sample Name"]].drop_duplicates().copy()
+src/gdsc/cosmic.py:307:    mapping = gdsc.merge(samples.drop_duplicates("SAMPLE_NAME"), left_on="Sample Name", right_on="SAMPLE_NAME", how="left", validate="one_to_one")
+src/gdsc/data.py:21:    "gdsc1_response": "GDSC1_fitted_dose_response_24Jul22.csv",
+src/gdsc/data.py:22:    "gdsc2_response": "GDSC2_fitted_dose_response_24Jul22.csv",
+src/gdsc/data.py:97:    """Return the cached GDSC1/GDSC2 response files."""
+src/gdsc/data.py:138:    GDSC1 and GDSC2 fitted response files are concatenated.
+src/gdsc/data.py:179:    data = response_data.merge(
